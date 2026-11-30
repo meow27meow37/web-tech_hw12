@@ -1,7 +1,7 @@
 {
   "name": "shabdanova-video-chat",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "main": "dist-electron/main.cjs",
   "description": "Shabdanova Video Chat - WebRTC video call 1 on 1",
